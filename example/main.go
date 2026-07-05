@@ -24,7 +24,7 @@ func main() {
 	}
 	fmt.Printf("Found %d device(s):\n", count)
 
-	for i := 0; i < count; i++ {
+	for i := range count {
 		name := rtlsdr.GetDeviceName(i)
 		strs, err := rtlsdr.GetDeviceUSBStrings(i)
 		if err != nil {

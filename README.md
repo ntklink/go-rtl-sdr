@@ -33,7 +33,25 @@ Go bindings for the [rtl-sdr](https://github.com/osmocom/rtl-sdr) library, allow
    brew install librtlsdr
    ```
 
-2. **Udev rules** (to avoid requiring root on Linux)
+2. **Install libusb-1.0 development files**
+
+   rtl-sdr depends on libusb-1.0. Most systems already have the runtime library installed, but the development headers and pkg-config file are needed for building:
+
+   ```bash
+   # Debian / Ubuntu
+   sudo apt install libusb-1.0-0-dev
+
+   # Fedora / RHEL
+   sudo dnf install libusb1-devel
+
+   # Arch Linux
+   sudo pacman -S libusb
+
+   # macOS (Homebrew)
+   brew install libusb
+   ```
+
+3. **Udev rules** (to avoid requiring root on Linux)
 
    The `rtl-sdr.rules` file from the rtl-sdr source repository can be installed to `/etc/udev/rules.d/` to allow non-root users to access the device.
 

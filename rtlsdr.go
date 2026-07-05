@@ -4,7 +4,7 @@
 package rtlsdr
 
 /*
-#cgo pkg-config: librtlsdr
+#cgo pkg-config: librtlsdr libusb-1.0
 #include <stdlib.h>
 #include <string.h>
 #include <rtl-sdr.h>
